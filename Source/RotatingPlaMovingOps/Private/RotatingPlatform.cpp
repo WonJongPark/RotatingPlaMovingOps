@@ -14,6 +14,7 @@ ARotatingPlatform::ARotatingPlatform()
 
 	StaticMeshComp = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("StaticMesh"));
 	StaticMeshComp->SetupAttachment(SceneRoot);
+	
 
 	RotationSpeed = 90.0f;
 }
