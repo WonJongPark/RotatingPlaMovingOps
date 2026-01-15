@@ -16,7 +16,7 @@ AAutoDestoryPlatform::AAutoDestoryPlatform()
     StaticMeshComp = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("StaticMesh"));
     StaticMeshComp->SetupAttachment(SceneRoot);
 
-    DestoryTime = 5.0f;
+    DestoryTime = FMath::RandRange(3.0f, 7.0f);
 }
 
 // Called when the game starts or when spawned
