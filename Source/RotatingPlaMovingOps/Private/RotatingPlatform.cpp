@@ -14,8 +14,16 @@ ARotatingPlatform::ARotatingPlatform()
 
 	StaticMeshComp = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("StaticMesh"));
 	StaticMeshComp->SetupAttachment(SceneRoot);
-
-	RotationSpeed = 90.0f;
+	
+	if (FMath::RandBool())
+	{
+		RotationDirection = 1.0f;
+	}
+	else
+	{
+		RotationDirection = -1.0f;
+	}
+	RotationSpeed = FMath::RandRange(45.0f, 270.0f) * RotationDirection;
 }
 
 // Called when the game starts or when spawned

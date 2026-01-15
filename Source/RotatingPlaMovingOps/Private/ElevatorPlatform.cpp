@@ -16,7 +16,7 @@ AElevatorPlatform::AElevatorPlatform()
 	StaticMeshComp->SetupAttachment(SceneRoot);
 
 	MaxRange = 200.0f;
-	MoveSpeed = 200.0f;
+	MoveSpeed = FMath::RandRange(50.0f, 500.0f);
 	CurrentDirection = 1.0f;
 }
 

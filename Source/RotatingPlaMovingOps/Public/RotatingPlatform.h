@@ -29,4 +29,7 @@ protected:
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Platform Settings")
 	float RotationSpeed;
+
+private:
+	float RotationDirection;
 };
